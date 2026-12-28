@@ -7,7 +7,16 @@ A product management portfolio piece by **Shreyal Shah**: an in-park navigation 
 ## What it covers
 1. Reality check: is Google Maps inside Disney parks today?
 2. Product at a glance, problem and discovery, hypotheses H1–H4
-3. Personas Alpha to Zeta (elderly couple, young couple, family, teen, wheelchair user, park ops lead)
+3. Personas Alpha to Zeta
+
+   | Persona | Who | Wants | Pain point | Route mode |
+   |---|---|---|---|---|
+   | **Alpha** | Retired couple, 68 and 65 | Shortest, flat route together; benches, restrooms, shade | Tire quickly; small text on maps; one phone between them | Quick |
+   | **Beta** | Young couple, 27 | Souvenir shops, cafés, food stalls, photo spots, rides in between | Miss hidden spots; plan nothing ahead | Explore |
+   | **Gamma** | Family, kids 6 and 11 | Rides each child can take; snacks; rest; meeting points | Height-limit surprises; fear of a lost child | Family |
+   | **Delta** | Teen, 17 | Big rides at his own pace, then meet the family fast | Long lines; regrouping wastes time | Quick + queue-smart |
+   | **Epsilon** | Wheelchair user, 34 | Step-free paths, accessible rides and restrooms | Discovers barriers too late | Accessible |
+   | **Zeta** | Park operations lead, 45 | Spread crowds, fewer complaints, more food and beverage sales | Hotspots at popular rides; idle stalls | Ops dashboard |
 4. Customer journey, market and competition, vision and OKRs
 5. Route modes (Quick, Explore, Family, Accessible), feature set, parade invites
 6. RICE and MoSCoW prioritisation, wireframes, user stories
