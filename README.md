@@ -1,4 +1,4 @@
-# ProductManagement_ParkModeGoogleMaps: product management case study
+# ProductManagement_ParkModeGoogleMaps: Case Study
 
 A product management portfolio piece by **Shreyal Shah**: an in-park navigation layer for Google Maps, piloted at Hong Kong Disneyland and designed to scale to other Disney resorts.
 
