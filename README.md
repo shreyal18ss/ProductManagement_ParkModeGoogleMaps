@@ -16,9 +16,8 @@ A product management portfolio piece by **Shreyal Shah**: an in-park navigation 
 9. Numbers index (G = Googled, D = Derived, A = Assumed) and sources
 
 ## Notes
-- Independent concept. Not affiliated with or endorsed by Google or Disney.
+- Independent concept. Not affiliated with or endorsed by Google or Disney as on 28 Dec, 2026.
 - Numbers marked A are assumptions to validate in a pilot; G-coded figures cite public sources listed in the page.
 - The park map is a schematic, not to scale.
 
-## Publish as a website (optional)
-Settings → Pages → Deploy from branch → `main` / root. The case study then opens at `https://<your-username>.github.io/ProductManagement_ParkModeGoogleMaps/`.
+
